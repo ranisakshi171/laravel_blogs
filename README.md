@@ -7,16 +7,16 @@
 
 3)Download project from github
 
-3)Go to laravel folder named "laravel_blogs".
+4)Go to laravel folder named "laravel_blogs".
 
-4)In the url type cmd and run command php artisan serve.
+5)In the url type cmd and run command php artisan serve.
 
-5)Go to google website, in the url type http://127.0.0.1:8000
+6)Go to google website, in the url type http://127.0.0.1:8000
 
-6)Login Credentials
+7)Login Credentials
   
   Admin -> email - admin@example.com, password - password 
   
   User -> email - user@gmail.com, password - 12345678
 
-7)Now run your project successfully.
+8)Now run your project successfully.
