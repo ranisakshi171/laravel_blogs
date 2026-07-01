@@ -15,7 +15,8 @@
 
 6)Login Credentials
   
-  Admin -> email - admin@example.com, password - password
+  Admin -> email - admin@example.com, password - password 
+  
   User -> email - user@gmail.com, password - 12345678
 
 7)Now run your project successfully.
